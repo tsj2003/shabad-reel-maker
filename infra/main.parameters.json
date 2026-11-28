@@ -1,0 +1,24 @@
+{
+  "$schema": "https://schema.management.azure.com/schemas/2019-04-01/deploymentParameters.json#",
+  "contentVersion": "1.0.0.0",
+  "parameters": {
+    "environmentName": {
+      "value": "shabad-reel-maker-dev-8912"
+    },
+    "location": {
+      "value": "centralindia"
+    },
+    "sessionId": {
+      "value": "8912eec3-ab2a-4ff6-a90a-5856137b3a36"
+    },
+    "deployedBy": {
+      "value": "Tarandeep singh juneja"
+    },
+    "createdAt": {
+      "value": "2026-11-27T19:39:41Z"
+    },
+    "deployerObjectId": {
+      "value": ""
+    }
+  }
+}

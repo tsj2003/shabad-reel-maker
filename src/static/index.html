@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Shabad Reel Maker</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,560;9..144,650&family=Mukta+Mahee:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body>
+  <header class="mast">
+    <p class="eyebrow">1080 × 1920</p>
+    <h1>Shabad Reel Maker</h1>
+    <p class="lede">Upload a video, time each Gurmukhi line and its English meaning, then download the rendered reel. You set the start and end. Nothing is transcribed.</p>
+  </header>
+
+  <main class="layout">
+    <form id="reel-form" class="bench">
+      <section class="panel">
+        <h2>Video</h2>
+        <label class="file-pick">
+          <input id="video" name="video" type="file" accept="video/*,.mov,.m4v,.mkv,.webm,.avi" required />
+          <span>Choose a video</span>
+        </label>
+        <p id="file-name" class="file-name">No file yet</p>
+        <video id="source-preview" class="preview" controls playsinline hidden></video>
+      </section>
+
+      <section class="panel">
+        <div class="panel-head">
+          <h2>Timeline</h2>
+          <button type="button" id="add-cue" class="text-button">Add cue</button>
+        </div>
+        <div id="cues" class="cues"></div>
+      </section>
+
+      <button type="submit" id="render" class="render">Render reel</button>
+      <p id="form-error" class="error" hidden></p>
+    </form>
+
+    <aside class="result panel" aria-live="polite">
+      <h2>Reel</h2>
+      <p id="status" class="status">A finished reel shows up here.</p>
+      <video id="reel" class="preview reel" controls playsinline hidden></video>
+      <a id="download" class="download" hidden download="shabad-reel.mp4">Download mp4</a>
+    </aside>
+  </main>
+  <script src="/static/app.js"></script>
+</body>
+</html>

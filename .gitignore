@@ -1,0 +1,18 @@
+.copilot-azure/
+__pycache__/
+.venv/
+data/
+*.pyc
+.env
+.DS_Store
+.pytest_cache/
+_build/
+_shabad/
+Shabad Reels/
+*.mov
+*.MOV
+*.mp4
+*.jpeg
+*.jpg
+*.png
+

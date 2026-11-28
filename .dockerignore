@@ -1,0 +1,23 @@
+.git
+.venv
+__pycache__
+*.pyc
+.env
+.env.*
+.azure
+.copilot-azure
+infra
+*.md
+_shabad
+.pytest_cache
+tests
+*.mov
+*.MOV
+*.mp4
+*.MP4
+*.jpg
+*.jpeg
+*.png
+*.wav
+*.zip
+Shabad Reels
